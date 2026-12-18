@@ -1,0 +1,50 @@
+Cloud Forensics Log Preservation Checker
+========================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - cloud-account-1: 46.0/100 (critical)
+  - cloud-account-2: 54.0/100 (high)
+  - cloud-account-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] cloud-account-1: Log retention shorter than dwell time
+  Attackers dwell longer than default log retention.
+  Fix: Retain security logs at least 12 months.
+[CRITICAL] cloud-account-2: Logs not immutable
+  An attacker with admin rights deletes their trail.
+  Fix: Store logs in immutable, separate-account storage.
+[CRITICAL] cloud-account-3: Log retention shorter than dwell time
+  Attackers dwell longer than default log retention.
+  Fix: Retain security logs at least 12 months.
+[HIGH] cloud-account-1: Logs not centralised
+  Per-account logs fragment the investigation timeline.
+  Fix: Centralise logs across accounts and regions.
+[HIGH] cloud-account-1: No legal-hold process
+  Auto-deletion destroys evidence under dispute.
+  Fix: Define legal-hold triggers and owners.
+[HIGH] cloud-account-2: Clock basis not verified
+  Skewed timestamps break cross-cloud timelines.
+  Fix: Document UTC basis and verify NTP discipline.
+[HIGH] cloud-account-3: Logs not centralised
+  Per-account logs fragment the investigation timeline.
+  Fix: Centralise logs across accounts and regions.
+[HIGH] cloud-account-3: No legal-hold process
+  Auto-deletion destroys evidence under dispute.
+  Fix: Define legal-hold triggers and owners.
+[MEDIUM] cloud-account-1: Log access not audited
+  Unwatched evidence stores invite tampering.
+  Fix: Audit and alert on log-store access.
+[MEDIUM] cloud-account-2: Original log format not preserved
+  Converted logs lose fields investigators need.
+  Fix: Preserve original JSON alongside parsed views.
+[MEDIUM] cloud-account-3: Log access not audited
+  Unwatched evidence stores invite tampering.
+  Fix: Audit and alert on log-store access.
+[LOW] cloud-account-2: Preservation never tested
+  Untested restores fail during real incidents.
+  Fix: Test log retrieval and hold quarterly.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

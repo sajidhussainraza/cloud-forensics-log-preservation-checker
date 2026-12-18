@@ -1,0 +1,28 @@
+{
+  "tool": "cloud-forensics-log-preservation-checker",
+  "version": "1.0.0",
+  "title": "Cloud Forensics Log Preservation Checker",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "cloud-account-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "cloud-account-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "cloud-account-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}

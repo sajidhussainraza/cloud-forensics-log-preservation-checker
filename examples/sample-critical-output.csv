@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,cloud-account-1,logs_immutable,Logs not immutable,An attacker with admin rights deletes their trail.,"Store logs in immutable, separate-account storage.",0.0,F,CRITICAL
+critical,cloud-account-1,retention_covers_dwell_time,Log retention shorter than dwell time,Attackers dwell longer than default log retention.,Retain security logs at least 12 months.,0.0,F,CRITICAL
+critical,cloud-account-2,logs_immutable,Logs not immutable,An attacker with admin rights deletes their trail.,"Store logs in immutable, separate-account storage.",0.0,F,CRITICAL
+critical,cloud-account-2,retention_covers_dwell_time,Log retention shorter than dwell time,Attackers dwell longer than default log retention.,Retain security logs at least 12 months.,0.0,F,CRITICAL
+critical,cloud-account-3,logs_immutable,Logs not immutable,An attacker with admin rights deletes their trail.,"Store logs in immutable, separate-account storage.",0.0,F,CRITICAL
+critical,cloud-account-3,retention_covers_dwell_time,Log retention shorter than dwell time,Attackers dwell longer than default log retention.,Retain security logs at least 12 months.,0.0,F,CRITICAL
+high,cloud-account-1,centralised_collection,Logs not centralised,Per-account logs fragment the investigation timeline.,Centralise logs across accounts and regions.,0.0,F,CRITICAL
+high,cloud-account-1,clock_sync_verified,Clock basis not verified,Skewed timestamps break cross-cloud timelines.,Document UTC basis and verify NTP discipline.,0.0,F,CRITICAL
+high,cloud-account-1,legal_hold_process,No legal-hold process,Auto-deletion destroys evidence under dispute.,Define legal-hold triggers and owners.,0.0,F,CRITICAL
+high,cloud-account-2,centralised_collection,Logs not centralised,Per-account logs fragment the investigation timeline.,Centralise logs across accounts and regions.,0.0,F,CRITICAL
+high,cloud-account-2,clock_sync_verified,Clock basis not verified,Skewed timestamps break cross-cloud timelines.,Document UTC basis and verify NTP discipline.,0.0,F,CRITICAL
+high,cloud-account-2,legal_hold_process,No legal-hold process,Auto-deletion destroys evidence under dispute.,Define legal-hold triggers and owners.,0.0,F,CRITICAL
+high,cloud-account-3,centralised_collection,Logs not centralised,Per-account logs fragment the investigation timeline.,Centralise logs across accounts and regions.,0.0,F,CRITICAL
+high,cloud-account-3,clock_sync_verified,Clock basis not verified,Skewed timestamps break cross-cloud timelines.,Document UTC basis and verify NTP discipline.,0.0,F,CRITICAL
+high,cloud-account-3,legal_hold_process,No legal-hold process,Auto-deletion destroys evidence under dispute.,Define legal-hold triggers and owners.,0.0,F,CRITICAL
+medium,cloud-account-1,access_to_logs_audited,Log access not audited,Unwatched evidence stores invite tampering.,Audit and alert on log-store access.,0.0,F,CRITICAL
+medium,cloud-account-1,export_format_preserved,Original log format not preserved,Converted logs lose fields investigators need.,Preserve original JSON alongside parsed views.,0.0,F,CRITICAL
+medium,cloud-account-2,access_to_logs_audited,Log access not audited,Unwatched evidence stores invite tampering.,Audit and alert on log-store access.,0.0,F,CRITICAL
+medium,cloud-account-2,export_format_preserved,Original log format not preserved,Converted logs lose fields investigators need.,Preserve original JSON alongside parsed views.,0.0,F,CRITICAL
+medium,cloud-account-3,access_to_logs_audited,Log access not audited,Unwatched evidence stores invite tampering.,Audit and alert on log-store access.,0.0,F,CRITICAL
+medium,cloud-account-3,export_format_preserved,Original log format not preserved,Converted logs lose fields investigators need.,Preserve original JSON alongside parsed views.,0.0,F,CRITICAL
+low,cloud-account-1,preservation_tested,Preservation never tested,Untested restores fail during real incidents.,Test log retrieval and hold quarterly.,0.0,F,CRITICAL
+low,cloud-account-2,preservation_tested,Preservation never tested,Untested restores fail during real incidents.,Test log retrieval and hold quarterly.,0.0,F,CRITICAL
+low,cloud-account-3,preservation_tested,Preservation never tested,Untested restores fail during real incidents.,Test log retrieval and hold quarterly.,0.0,F,CRITICAL

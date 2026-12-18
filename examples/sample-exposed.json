@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "cloud_accounts": [
+    {
+      "id": "cloud-account-1",
+      "criticality": "critical",
+      "retention_covers_dwell_time": false,
+      "logs_immutable": true,
+      "centralised_collection": false,
+      "clock_sync_verified": true,
+      "legal_hold_process": false,
+      "export_format_preserved": true,
+      "access_to_logs_audited": false,
+      "preservation_tested": true
+    },
+    {
+      "id": "cloud-account-2",
+      "criticality": "high",
+      "retention_covers_dwell_time": true,
+      "logs_immutable": false,
+      "centralised_collection": true,
+      "clock_sync_verified": false,
+      "legal_hold_process": true,
+      "export_format_preserved": false,
+      "access_to_logs_audited": true,
+      "preservation_tested": false
+    },
+    {
+      "id": "cloud-account-3",
+      "criticality": "medium",
+      "retention_covers_dwell_time": false,
+      "logs_immutable": true,
+      "centralised_collection": false,
+      "clock_sync_verified": true,
+      "legal_hold_process": false,
+      "export_format_preserved": true,
+      "access_to_logs_audited": false,
+      "preservation_tested": true
+    }
+  ]
+}

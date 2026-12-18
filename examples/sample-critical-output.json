@@ -1,0 +1,221 @@
+{
+  "tool": "cloud-forensics-log-preservation-checker",
+  "version": "1.0.0",
+  "title": "Cloud Forensics Log Preservation Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "cloud-account-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "cloud-account-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "cloud-account-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "cloud-account-1",
+      "id": "logs_immutable",
+      "title": "Logs not immutable",
+      "detail": "An attacker with admin rights deletes their trail.",
+      "fix": "Store logs in immutable, separate-account storage."
+    },
+    {
+      "severity": "critical",
+      "subject": "cloud-account-1",
+      "id": "retention_covers_dwell_time",
+      "title": "Log retention shorter than dwell time",
+      "detail": "Attackers dwell longer than default log retention.",
+      "fix": "Retain security logs at least 12 months."
+    },
+    {
+      "severity": "critical",
+      "subject": "cloud-account-2",
+      "id": "logs_immutable",
+      "title": "Logs not immutable",
+      "detail": "An attacker with admin rights deletes their trail.",
+      "fix": "Store logs in immutable, separate-account storage."
+    },
+    {
+      "severity": "critical",
+      "subject": "cloud-account-2",
+      "id": "retention_covers_dwell_time",
+      "title": "Log retention shorter than dwell time",
+      "detail": "Attackers dwell longer than default log retention.",
+      "fix": "Retain security logs at least 12 months."
+    },
+    {
+      "severity": "critical",
+      "subject": "cloud-account-3",
+      "id": "logs_immutable",
+      "title": "Logs not immutable",
+      "detail": "An attacker with admin rights deletes their trail.",
+      "fix": "Store logs in immutable, separate-account storage."
+    },
+    {
+      "severity": "critical",
+      "subject": "cloud-account-3",
+      "id": "retention_covers_dwell_time",
+      "title": "Log retention shorter than dwell time",
+      "detail": "Attackers dwell longer than default log retention.",
+      "fix": "Retain security logs at least 12 months."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-1",
+      "id": "centralised_collection",
+      "title": "Logs not centralised",
+      "detail": "Per-account logs fragment the investigation timeline.",
+      "fix": "Centralise logs across accounts and regions."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-1",
+      "id": "clock_sync_verified",
+      "title": "Clock basis not verified",
+      "detail": "Skewed timestamps break cross-cloud timelines.",
+      "fix": "Document UTC basis and verify NTP discipline."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-1",
+      "id": "legal_hold_process",
+      "title": "No legal-hold process",
+      "detail": "Auto-deletion destroys evidence under dispute.",
+      "fix": "Define legal-hold triggers and owners."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-2",
+      "id": "centralised_collection",
+      "title": "Logs not centralised",
+      "detail": "Per-account logs fragment the investigation timeline.",
+      "fix": "Centralise logs across accounts and regions."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-2",
+      "id": "clock_sync_verified",
+      "title": "Clock basis not verified",
+      "detail": "Skewed timestamps break cross-cloud timelines.",
+      "fix": "Document UTC basis and verify NTP discipline."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-2",
+      "id": "legal_hold_process",
+      "title": "No legal-hold process",
+      "detail": "Auto-deletion destroys evidence under dispute.",
+      "fix": "Define legal-hold triggers and owners."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-3",
+      "id": "centralised_collection",
+      "title": "Logs not centralised",
+      "detail": "Per-account logs fragment the investigation timeline.",
+      "fix": "Centralise logs across accounts and regions."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-3",
+      "id": "clock_sync_verified",
+      "title": "Clock basis not verified",
+      "detail": "Skewed timestamps break cross-cloud timelines.",
+      "fix": "Document UTC basis and verify NTP discipline."
+    },
+    {
+      "severity": "high",
+      "subject": "cloud-account-3",
+      "id": "legal_hold_process",
+      "title": "No legal-hold process",
+      "detail": "Auto-deletion destroys evidence under dispute.",
+      "fix": "Define legal-hold triggers and owners."
+    },
+    {
+      "severity": "medium",
+      "subject": "cloud-account-1",
+      "id": "access_to_logs_audited",
+      "title": "Log access not audited",
+      "detail": "Unwatched evidence stores invite tampering.",
+      "fix": "Audit and alert on log-store access."
+    },
+    {
+      "severity": "medium",
+      "subject": "cloud-account-1",
+      "id": "export_format_preserved",
+      "title": "Original log format not preserved",
+      "detail": "Converted logs lose fields investigators need.",
+      "fix": "Preserve original JSON alongside parsed views."
+    },
+    {
+      "severity": "medium",
+      "subject": "cloud-account-2",
+      "id": "access_to_logs_audited",
+      "title": "Log access not audited",
+      "detail": "Unwatched evidence stores invite tampering.",
+      "fix": "Audit and alert on log-store access."
+    },
+    {
+      "severity": "medium",
+      "subject": "cloud-account-2",
+      "id": "export_format_preserved",
+      "title": "Original log format not preserved",
+      "detail": "Converted logs lose fields investigators need.",
+      "fix": "Preserve original JSON alongside parsed views."
+    },
+    {
+      "severity": "medium",
+      "subject": "cloud-account-3",
+      "id": "access_to_logs_audited",
+      "title": "Log access not audited",
+      "detail": "Unwatched evidence stores invite tampering.",
+      "fix": "Audit and alert on log-store access."
+    },
+    {
+      "severity": "medium",
+      "subject": "cloud-account-3",
+      "id": "export_format_preserved",
+      "title": "Original log format not preserved",
+      "detail": "Converted logs lose fields investigators need.",
+      "fix": "Preserve original JSON alongside parsed views."
+    },
+    {
+      "severity": "low",
+      "subject": "cloud-account-1",
+      "id": "preservation_tested",
+      "title": "Preservation never tested",
+      "detail": "Untested restores fail during real incidents.",
+      "fix": "Test log retrieval and hold quarterly."
+    },
+    {
+      "severity": "low",
+      "subject": "cloud-account-2",
+      "id": "preservation_tested",
+      "title": "Preservation never tested",
+      "detail": "Untested restores fail during real incidents.",
+      "fix": "Test log retrieval and hold quarterly."
+    },
+    {
+      "severity": "low",
+      "subject": "cloud-account-3",
+      "id": "preservation_tested",
+      "title": "Preservation never tested",
+      "detail": "Untested restores fail during real incidents.",
+      "fix": "Test log retrieval and hold quarterly."
+    }
+  ]
+}
